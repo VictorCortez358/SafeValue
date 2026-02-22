@@ -1,0 +1,33 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# Test and coverage outputs
+TestResults/
+*.coverage
+*.coveragexml
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# Local secrets and environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

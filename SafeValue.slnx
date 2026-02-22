@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SafeValue.Tests/SafeValue.Tests.csproj" />
+  <Project Path="SafeValue/SafeValue.csproj" />
+</Solution>
